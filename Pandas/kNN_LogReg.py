@@ -86,5 +86,3 @@ print('\nRelatório de classificação:')
 print(classification_report(y_teste, previsoes, target_names=['Sem doença', 'Com doença']))
 
 # Interpretação: coeficientes positivos aumentam a chance de doenças, negativos diminuem. Comos os dados foram padronizados, os coeficientes são comparáveis entre si (quanto maior o valor absoluto, maior a influência)
-
-
