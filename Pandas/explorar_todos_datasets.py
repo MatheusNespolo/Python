@@ -96,6 +96,6 @@ print(f"[PASTA] Localizacao: C:\\Users\\matheusn\\Documents\\GitHub\\Python\\Pan
 print(f"\n[PROXIMOS PASSOS]")
 print("   1. Escolha um dataset (recomendo 'Diabetes Prediction' para comecar)")
 print("   2. Execute: python Pandas/exemplo_diabetes_dataset.py")
-print("   3. Adapte PreProcessamento.py para os outros datasets")
+print("   3. Adapte PreProc.py para os outros datasets")
 print("   4. Treine seu primeiro modelo ML!")
 print("\n[FIM] Bons estudos!")
